@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment
+.venv/
+
+# Environment variables (IMPORTANT)
+.env
+
+# Vector database (ChromaDB)
+chroma_db/
+
+# Streamlit cache
+.streamlit/
+.streamlit/config.toml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
